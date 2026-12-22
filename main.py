@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route('/')
 def hello():
   return (
-      'Hello from Google Cloud App Engine via GitHub Actions & WIF (Timestamped'
+      'Happy Xmas from Google Cloud App Engine via GitHub Actions & WIF (Timestamped'
       ' Lab)!'
   )
 
