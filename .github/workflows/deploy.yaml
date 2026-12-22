@@ -19,8 +19,8 @@ jobs:
       - name: Authenticate to Google Cloud
         uses: google-github-actions/auth@v2
         with:
-          workload_identity_provider: 'projects/780460971678/locations/global/workloadIdentityPools/github-pool-2010/providers/github-provider-2010'
-          service_account: 'gh-actions-deployer-2010@section31-509508.iam.gserviceaccount.com'
+          workload_identity_provider: 'projects/90873963119/locations/global/workloadIdentityPools/github-actions-pool/providers/github-provider'
+          service_account: 'github-actions-deployer@caramel-base-517910-u6.iam.gserviceaccount.com'
 
       - name: Deploy to App Engine
         uses: google-github-actions/deploy-appengine@v2
